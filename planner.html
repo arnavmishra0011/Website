@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner | Wanderly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar"><a class="brand" href="index.html">✈ Wanderly</a>
+        <nav><a href="index.html">Home</a><a href="destinations.html">Explore</a><a href="register.html">Register</a><a
+                class="active" href="planner.html">Planner</a><a href="login.html">Login</a></nav>
+    </header>
+    <main class="page-wrap planner-wrap">
+        <div class="page-heading"><span class="eyebrow">YOUR ADVENTURE, YOUR RULES</span>
+            <h1>Build your <em>itinerary.</em></h1>
+            <p>Tell us a little about your trip and add the moments you don't want to miss.</p>
+        </div>
+        <div class="planner-layout">
+            <section class="planner-panel">
+                <h2>✦ Trip details</h2>
+                <form id="tripForm"><label>Destination</label><input id="destination" type="text"
+                        placeholder="e.g. Manali, Darjeeling, Shimla" required>
+                    <div class="two-col">
+                        <div><label>Start date</label><input id="startDate" type="date" required></div>
+                        <div><label>Number of days</label><input id="days" type="number" min="1" max="30" value="5"
+                                required></div>
+                    </div><label>Travel style</label><select id="travelStyle">
+                        <option disabled selected hidden>Select</option>
+                        <option>Adventure</option>
+                        <option>Relaxation</option>
+                        <option>Culture & history</option>
+                        <option>Food exploration</option>
+                        <option>Family trip</option>
+                    </select><button class="btn full" type="submit">Create trip outline →</button>
+                </form>
+            </section>
+            <section class="itinerary-panel">
+                <div class="itinerary-top">
+                    <div><span class="eyebrow">YOUR TRIP BOARD</span>
+                        <h2 id="tripTitle">The adventure awaits</h2>
+                    </div><span class="sun-icon">☀</span>
+                </div>
+                <p id="tripMeta" class="muted">Your itinerary will appear here.</p>
+                <div id="itineraryList" class="itinerary-list">
+                    <div class="empty-state">🗺️<br><strong>Your map is still blank.</strong><br>Fill in your trip
+                        details to create your first outline.</div>
+                </div>
+                <form id="activityForm" class="activity-form"><label>Add an activity</label>
+                    <div class="add-row"><input id="activity" type="text"
+                            placeholder="e.g. Visit the local market"><button class="btn add-btn" type="submit">+
+                            Add</button></div>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer>© 2026 Wanderly · The best stories start with a plan.</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

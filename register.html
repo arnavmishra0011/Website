@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Wanderly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar"><a class="brand" href="index.html">✈ Wanderly</a>
+        <nav><a href="index.html">Home</a><a href="destinations.html">Explore</a><a class="active"
+                href="register.html">Register</a><a href="planner.html">Planner</a><a href="login.html">Login</a></nav>
+    </header>
+    <main class="auth-layout">
+        <div class="auth-art register-art"><span class="eyebrow">MAKE ROOM FOR ADVENTURE</span>
+            <h1>Every great journey begins with <em>hello.</em></h1>
+            <p>Create your free Wanderly account and start collecting places to go.</p>
+            <div class="art-sticker">✈<br><small>GO<br>EXPLORE</small></div>
+        </div>
+        <section class="auth-card"><span class="eyebrow">JOIN THE JOURNEY</span>
+            <h2>Create account</h2>
+            <p class="muted">A few details and you're ready to go.</p>
+            <form id="registerForm"><label>Full name</label><input id="regName" type="text" placeholder="Your name"
+                    required><label>Email address</label><input id="regEmail" type="email" placeholder="you@gmail.com"
+                    required><label>Password</label><input id="regPassword" type="password"
+                    placeholder="At least 8 characters" minlength="8" required><button class="btn full"
+                    type="submit">Create my account →</button>
+                <p id="registerMessage" class="form-message"></p>
+            </form>
+            <p class="switch-auth">Already have an account? <a href="login.html">Log in</a></p>
+        </section>
+    </main>
+    <footer>© 2026 Wanderly · Made for your next adventure.</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

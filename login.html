@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Wanderly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar"><a class="brand" href="index.html">✈ Wanderly</a>
+        <nav><a href="index.html">Home</a><a href="destinations.html">Explore</a><a href="register.html">Register</a><a
+                href="planner.html">Planner</a><a class="active" href="login.html">Login</a></nav>
+    </header>
+    <main class="auth-layout login-layout">
+        <div class="auth-art login-art"><span class="eyebrow">THE WORLD IS WAITING</span>
+            <h1>Pick up where your <em>dreams left off.</em></h1>
+            <p>Your next favourite memory might be one trip away.</p>
+            <div class="quote">“Jobs fill your pocket, but adventures fill your soul.”</div>
+        </div>
+        <section class="auth-card"><span class="eyebrow">WELCOME BACK</span>
+            <h2>Log in</h2>
+            <p class="muted">Your next adventure is calling.</p>
+            <form id="loginForm"><label>Email address</label><input id="loginEmail" type="email"
+                    placeholder="you@example.com" required><label>Password</label><input id="loginPassword"
+                    type="password" placeholder="Your password" required><button class="btn full" type="submit">Let's
+                    travel →</button>
+                <p id="loginMessage" class="form-message"></p>
+            </form>
+            <p class="switch-auth">New to Wanderly? <a href="register.html">Create an account</a></p>
+        </section>
+    </main>
+    <footer>© 2026 Wanderly · Welcome back, traveller.</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
